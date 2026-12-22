@@ -1,0 +1,1 @@
+FluxRoute Desktop · [Репозиторий](https://github.com/klondike0x/FluxRoute) · [Releases](https://github.com/klondike0x/FluxRoute/releases) · [Issues](https://github.com/klondike0x/FluxRoute/issues) · [Discussions](https://github.com/klondike0x/FluxRoute/discussions)
